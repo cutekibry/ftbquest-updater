@@ -1,0 +1,14 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+translations/new/*.json
+translations/old/*.json
+lcs_infos/lcs.json
+
+# Virtual environments
+.venv
